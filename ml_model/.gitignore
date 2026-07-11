@@ -1,0 +1,3 @@
+__pycache__/
+hinglish_model/checkpoint-*/
+xlm_roberta_hinglish_model/
